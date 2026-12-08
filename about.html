@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResourceHub - About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="top" class="moving-title">About Nile Tech</h1>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="employees.html">Employees</a>
+    <a href="resources.html">Resources</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="request.html">Request</a>
+    <a href="about.html">About</a>
+  </div>
+  <br>
+  <button onclick="toggleTheme()">Dark / Light</button>
+  <p>
+    Jump to:
+    <a href="#departments">Departments</a> |
+    <a href="#status">Status Board</a> |
+    <a href="#faq">FAQ</a> |
+    <a href="#contact">Contact</a>
+  </p>
+  <hr>
+  <h2>Who We Are</h2>
+  <img src="images/logo.png.jpg" alt="Nile Tech Logo" width="100" height="100">
+  <p>
+    <strong>Nile Tech</strong> is a technology company that builds software
+    for businesses.<br>
+    ResourceHub is our internal system for managing people, devices and rooms
+    in one place.
+  </p>
+  <h3 style="margin: 10px 40px; color: #ffd700;">Our Values</h3>
+  <ul>
+    <li>Organization
+      <ul>
+        <li>Every resource has an owner</li>
+        <li>Every request has a record</li>
+      </ul>
+    </li>
+    <li>Teamwork
+      <ul>
+        <li>Shared rooms and devices</li>
+        <li>Clear booking rules</li>
+      </ul>
+    </li>
+  </ul>
+  <hr>
+  <h2 id="departments">Departments</h2>
+  <div class="card fade">
+    <h2>IT</h2>
+    <p>Software, networks and devices.</p>
+    <p>Staff: 2</p>
+  </div>
+  <div class="card fade">
+    <h2>HR</h2>
+    <p>Hiring, training and employee support.</p>
+    <p>Staff: 2</p>
+  </div>
+  <div class="card fade">
+    <h2>Finance</h2>
+    <p>Budgets, payments and reports.</p>
+    <p>Staff: 1</p>
+  </div>
+  <h2 id="status">Resource Status Board</h2>
+  <table border="1">
+    <caption>Live Resource Status</caption>
+    <tr>
+      <th>Resource</th>
+      <th>Type</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>Laptops</td>
+      <td>Device</td>
+      <td class="ok">Available (8)</td>
+    </tr>
+    <tr>
+      <td>Projectors</td>
+      <td>Device</td>
+      <td class="busy">Limited (1 of 2)</td>
+    </tr>
+    <tr>
+      <td>Room A</td>
+      <td>Meeting Room</td>
+      <td class="busy">Booked today</td>
+    </tr>
+    <tr>
+      <td>Training Hall</td>
+      <td>Meeting Room</td>
+      <td class="ok">Available</td>
+    </tr>
+    <tr>
+      <td>Company Cars</td>
+      <td>Vehicle</td>
+      <td class="off">Under maintenance</td>
+    </tr>
+  </table>
+  <p>System status:</p>
+  <div class="spinner"></div>
+  <h2 id="faq">Frequently Asked Questions</h2>
+
+  <button onclick="toggleBox('faq1')">How do I request a resource?</button>
+  <div id="faq1" class="secret-box hidden">
+    Open the Request page, fill in the form and press Send Request.
+  </div>
+  <button onclick="toggleBox('faq2')">How long can I keep a laptop?</button>
+  <div id="faq2" class="secret-box hidden">
+    Up to one week. Ask IT if you need it longer.
+  </div>
+  <button onclick="toggleBox('faq3')">How do I book a meeting room?</button>
+  <div id="faq3" class="secret-box hidden">
+    Check the Schedule page for free slots, then send a room request.
+  </div>
+  <h2 id="contact">Contact Us</h2>
+  <table border="1">
+    <caption>Contact Information</caption>
+    <tr>
+      <th>Department</th>
+      <th>Email</th>
+      <th>Extension</th>
+    </tr>
+    <tr>
+      <td>IT Support</td>
+      <td><a href="mailto:it@niletech.com">it@niletech.com</a></td>
+      <td>101</td>
+    </tr>
+    <tr>
+      <td>HR</td>
+      <td><a href="mailto:hr@niletech.com">hr@niletech.com</a></td>
+      <td>201</td>
+    </tr>
+    <tr>
+      <td>Finance</td>
+      <td><a href="mailto:finance@niletech.com">finance@niletech.com</a></td>
+      <td>301</td>
+    </tr>
+  </table>
+  <p>
+    Visit our website:
+    <a href="https://www.google.com" target="_blank">niletech.com</a>
+  </p>
+  <p><a href="#top">Back to top</a></p>
+  <script src="script.js"></script>
+</body>
+</html>

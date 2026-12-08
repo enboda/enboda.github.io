@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResourceHub - Request</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Request a Resource</h1>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="employees.html">Employees</a>
+    <a href="resources.html">Resources</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="request.html">Request</a>
+    <a href="about.html">About</a>
+  </div>
+  <br>
+  <button onclick="toggleTheme()">Dark / Light</button>
+  <form action="index.html" onsubmit="return checkForm()">
+    <fieldset>
+      <legend>Request Form</legend>
+      <label for="fname">Employee Name:</label><br>
+      <input type="text" id="fname" name="fname"><br><br>
+      <label for="pass">Password:</label><br>
+      <input type="password" id="pass" name="pass"><br><br>
+      <label>Request Type:</label><br>
+      <input type="radio" id="new" name="rtype" value="New">
+      <label for="new">New</label><br>
+      <input type="radio" id="repair" name="rtype" value="Repair">
+      <label for="repair">Repair</label><br><br>
+      <label for="res">Resource:</label><br>
+      <select id="res" name="res">
+        <option value="laptop">Laptop</option>
+        <option value="projector">Projector</option>
+        <option value="room">Meeting Room</option>
+        <option value="car">Company Car</option>
+      </select><br><br>
+      <label for="dept">Department:</label><br>
+      <input list="depts" id="dept" name="dept">
+      <datalist id="depts">
+        <option value="IT">
+        <option value="HR">
+        <option value="Finance">
+      </datalist><br><br>
+      <label>Options:</label><br>
+      <input type="checkbox" id="urgent" name="urgent" value="yes">
+      <label for="urgent">Urgent</label><br>
+      <input type="checkbox" id="mail" name="mail" value="yes">
+      <label for="mail">Send me an email confirmation</label><br><br>
+      <label>Attachment:</label><br>
+      <input type="file"><br><br>
+      <button type="submit">Send Request</button>
+      <p id="msg"></p>
+    </fieldset>
+  </form>
+  <script src="script.js"></script>
+</body>
+</html>

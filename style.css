@@ -1,0 +1,318 @@
+ *{
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #0a0a0a;
+  color: #f5e9b8;
+  font-size: 18px;
+  padding: 25px;
+}
+h1 {
+  color: #ffd700;
+  text-transform: uppercase;
+  margin: 20px;
+  padding: 18px;
+  border: 3px solid #ffd700;
+  border-radius: 12px;
+  background-color: #141414;
+}
+#top {
+  font-size: 32px;
+}
+h2 {
+  color: #ffd700;
+  margin: 15px;
+  margin-top: 30px;
+  padding-left: 12px;
+  border-left: 6px solid #b8860b;
+}
+p {
+  margin: 10px;
+}
+a {
+  color: #ffd700;
+}
+strong {
+  color: #ffd700;
+}
+img {
+  border: 3px solid #ffd700;
+  border-radius: 10px;
+  margin: 10px;
+}
+.nav a {
+  display: inline-block;
+  padding: 10px 16px;
+  margin: 5px;
+  background-color: #141414;
+  color: #ffd700;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.nav a:hover {
+  background-color: #ffd700;
+  color: #0a0a0a;
+}
+button {
+  background-color: #ffd700;
+  color: #0a0a0a;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  padding: 10px 18px;
+  margin: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0a0a0a;
+  color: #ffd700;
+}
+.card {
+  display: inline-block;
+  width: 220px;
+  padding: 20px;
+  margin: 15px;
+  background-color: #141414;
+  color: #f5e9b8;
+  border: 3px solid #ffd700;
+  border-radius: 16px;
+}
+.card h2 {
+  color: #ffd700;
+  border-left: none;
+  margin: 0;
+  padding: 0;
+}
+.hidden {
+  display: none;
+}
+.secret-box {
+  background-color: #141414;
+  color: #ffd700;
+  border: 2px solid #ffd700;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px;
+}
+.b-solid  { border: 3px solid #ffd700;  padding: 10px; margin: 10px; }
+.b-dashed { border: 3px dashed #b8860b; padding: 10px; margin: 10px; }
+.b-dotted { border: 3px dotted #ffd700; padding: 10px; margin: 10px; }
+.b-double { border: 6px double #b8860b; padding: 10px; margin: 10px; }
+span   { color: #b8860b; font-weight: bold; }
+.note  { color: #ffd700; }
+#intro { color: #ffffff; }
+.force { color: #c084fc !important; }
+table {
+  margin: 20px;
+  background-color: #141414;
+  color: #f5e9b8;
+  border-color: #ffd700;
+}
+th, td {
+  padding: 10px;
+}
+th {
+  background-color: #ffd700;
+  color: #0a0a0a;
+}
+caption {
+  color: #ffd700;
+  font-weight: bold;
+  margin: 10px;
+}
+.ok   { color: #4ade80; font-weight: bold; }
+.busy { color: #ffd700; font-weight: bold; }
+.off  { color: #ff6b6b; font-weight: bold; }
+ol, ul {
+  margin: 15px 40px;
+}
+li {
+  margin: 8px;
+}
+fieldset {
+  margin: 20px;
+  padding: 20px;
+  width: 420px;
+  border: 2px solid #ffd700;
+  border-radius: 12px;
+  background-color: #141414;
+}
+legend {
+  color: #ffd700;
+  font-weight: bold;
+  padding: 0 10px;
+}
+input, select {
+  background-color: #0a0a0a;
+  color: #ffd700;
+  border: 2px solid #b8860b;
+  border-radius: 6px;
+  padding: 6px;
+  margin-top: 5px;
+}
+#msg {
+  color: #ffd700;
+  font-weight: bold;
+}
+.moving-title {
+  animation-name: slide;
+  animation-duration: 3s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+@keyframes slide {
+  0%   { transform: translate(0, 0); }
+  100% { transform: translate(100px, 0); }
+}
+/* 2) Pulse */
+.pulse {
+  animation: pulse-size 2s ease-in-out infinite;
+}
+@keyframes pulse-size {
+  0%   { width: 220px; }
+  50%  { width: 250px; }
+  100% { width: 220px; }
+}
+.spinner {
+  width: 80px;
+  height: 80px;
+  margin: 20px;
+  background-color: #ffd700;
+  border-radius: 50%;
+  animation-name: spin;
+  animation-duration: 4s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes spin {
+  0%   { transform: rotate(0deg);   background-color: #ffd700; }
+  50%  { transform: rotate(180deg); background-color: #b8860b; }
+  100% { transform: rotate(360deg); background-color: #ffd700; }
+}
+.spinner-reverse {
+  animation-direction: reverse;
+}
+.fade {
+  animation-name: fade-in;
+  animation-duration: 2s;
+  animation-delay: 1s;
+  animation-timing-function: ease-out;
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+@keyframes fade-in {
+  0%   { opacity: 0; transform: translate(0, 40px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+.path-box {
+  width: 60px;
+  height: 60px;
+  margin: 20px;
+  background-color: #ffd700;
+  animation: path 6s linear 0s infinite normal both running;
+}
+@keyframes path {
+  0%   { transform: translate(0, 0) rotate(0deg);          background-color: #ffd700; }
+  25%  { transform: translate(200px, 0) rotate(90deg);     background-color: #b8860b; }
+  50%  { transform: translate(200px, 60px) rotate(180deg); background-color: #ffd700; }
+  75%  { transform: translate(0, 60px) rotate(270deg);     background-color: #b8860b; }
+  100% { transform: translate(0, 0) rotate(360deg);        background-color: #ffd700; }
+}
+.race {
+  width: 40px;
+  height: 20px;
+  margin: 8px;
+  background-color: #ffd700;
+  border-radius: 4px;
+  animation-name: run;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+.t-linear      { animation-timing-function: linear; }
+.t-ease-in     { animation-timing-function: ease-in; }
+.t-ease-out    { animation-timing-function: ease-out; }
+.t-ease-in-out { animation-timing-function: ease-in-out; }
+
+@keyframes run {
+  0%   { transform: translate(0, 0); }
+  100% { transform: translate(300px, 0); }
+}
+.pulse:hover,
+.spinner:hover,
+.moving-title:hover,
+.path-box:hover,
+.race:hover {
+  animation-play-state: paused;
+  cursor: pointer;
+}
+body.light {
+  background-color: #fff8dc;
+  color: #1a1a1a;
+}
+body.light h1,
+body.light .card,
+body.light table,
+body.light fieldset,
+body.light .secret-box {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border-color: #c99a00;
+}
+body.light h1 {
+  color: #8a6900;
+}
+body.light h2 {
+  color: #8a6900;
+  border-left-color: #c99a00;
+}
+body.light .card h2 {
+  color: #8a6900;
+  border-left: none;
+}
+body.light a,
+body.light strong,
+body.light caption,
+body.light legend,
+body.light #msg {
+  color: #8a6900;
+}
+body.light .nav a {
+  background-color: #ffffff;
+  color: #8a6900;
+  border-color: #c99a00;
+}
+body.light .nav a:hover {
+  background-color: #c99a00;
+  color: #ffffff;
+}
+body.light th {
+  background-color: #c99a00;
+  color: #ffffff;
+}
+body.light input,
+body.light select {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border-color: #c99a00;
+}
+body.light button {
+  background-color: #c99a00;
+  color: #ffffff;
+  border-color: #c99a00;
+}
+body.light button:hover {
+  background-color: #ffffff;
+  color: #8a6900;
+}
+body.light span   { color: #555555; }
+body.light .note  { color: #8a6900; }
+body.light #intro { color: #000000; }
+body.light .ok   { color: #1a7f37; }
+body.light .busy { color: #8a6900; }
+body.light .off  { color: #b00020; }

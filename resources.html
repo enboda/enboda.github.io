@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResourceHub - Resources</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="top">Resources</h1>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="employees.html">Employees</a>
+    <a href="resources.html">Resources</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="request.html">Request</a>
+    <a href="about.html">About</a>
+  </div>
+  <br>
+  <button onclick="toggleTheme()">Dark / Light</button>
+  <button onclick="toggleBox('policy')">Show / Hide Usage Policy</button>
+
+  <div id="policy" class="secret-box hidden">
+    Return every resource on time and report any damage to the IT department.
+  </div>
+  <p>
+    Jump to:
+    <a href="#devices">Devices</a> |
+    <a href="#rooms">Rooms</a> |
+    <a href="#cars">Cars</a>
+  </p>
+  <h2>Company Resources</h2>
+  <div class="side-layout">
+    <div class="side-left">
+      <ol>
+        <li id="devices">Devices
+          <ul>
+            <li>Laptops (8)</li>
+            <li>Projectors (2)</li>
+            <li>Printers (2)</li>
+          </ul>
+        </li>
+        <li id="rooms">Meeting Rooms
+          <ul>
+            <li>Room A (10 seats)</li>
+            <li>Room B (6 seats)</li>
+            <li>Training Hall (30 seats)</li>
+          </ul>
+        </li>
+        <li id="cars">Company Cars
+          <ul>
+            <li>Toyota Corolla</li>
+            <li>Hyundai Elantra</li>
+          </ul>
+        </li>
+      </ol>
+      <img src="images/office.png.jpg" alt="Office" width="200" height="120">
+      <img src="images/devices.png.jpg" alt="Company Devices" width="200" height="120">
+    </div>
